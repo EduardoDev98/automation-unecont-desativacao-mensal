@@ -5,6 +5,9 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Status](https://img.shields.io/badge/Status-Produção-brightgreen?style=for-the-badge)
 
+## 🖥️ Workflow
+![Workflow n8n](Captura%20de%20tela%202026-05-27%20153537.png)
+
 > Workflow n8n que automatiza a desativação de clientes no sistema UneCont, cruzando dados de uma planilha Google Sheets com o sistema web — sem API oficial, simulando navegação autenticada.
 
 ---
